@@ -14,7 +14,7 @@ app.use(express.json());
 app.use(cors({
   origin: [
     "http://localhost:5173",
-    "https://YOUR_FRONTEND_URL.vercel.app"
+    "https://dine-flow-frontend-sage.vercel.app"
   ],
   credentials: true
 }));
